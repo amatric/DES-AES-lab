@@ -1,0 +1,7 @@
+{
+  "example": {
+    "plaintext": "0123456789ABCDEF",
+    "key": "133457799BBCDFF1",
+    "ciphertext": "85E813540F0AB405"
+  }
+}
